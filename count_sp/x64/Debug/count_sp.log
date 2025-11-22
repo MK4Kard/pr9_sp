@@ -1,0 +1,3 @@
+﻿  count_sp.cpp
+C:\Users\DNS\OneDrive\Рабочий стол\Доделывать\pr9_sp_KMA\count_sp\count_sp.cpp(13,15): warning C4312: приведение типов: преобразование из "int" в "HANDLE" большего размера
+  count_sp.vcxproj -> C:\Users\DNS\OneDrive\Рабочий стол\Доделывать\pr9_sp_KMA\x64\Debug\count_sp.exe
